@@ -1,0 +1,136 @@
+/* estilos generales */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* HEADER */
+
+header {
+    background-color: #1a0610;
+    padding: 20px;
+
+}
+
+
+#caja-central {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: white;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: rgba(255,255,255,0.9);
+    border-radius: 10px;
+}
+
+#caja-central img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+}
+/* NAV */
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color:black
+    ;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECCIÓN 1 */
+
+.seccion1 {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: rgba(244,244,244,0.9);
+}
+
+#imagen {
+    flex: 1;
+    min-width: 300px;
+}
+#texto {
+    flex: 1;
+    min-width: 300px;
+    color: #333;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#imagen img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* SECCIÓN 2 */
+
+.seccion2 {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: #eee;
+}
+
+.persona {
+    width: 100%;
+    background-color: white;
+    margin-bottom: 15px;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ------------------------- */
+/* MEDIA */
+/* ------------------------- */
+
+/* TABLET */
+@media screen and (min-width: 768px) {
+
+    .persona {
+        width: 49%; /* dejamos espacio entre tarjetas */
+        margin-right: 1%;
+    }
+
+}
+
+/* MONITOR GRANDE */
+@media screen and (min-width: 1200px) {
+
+    .persona {
+        width: 32%;
+    }
+
+}
